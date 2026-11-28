@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T16:53:02.126002+00:00",
+  "generatedAt": "2026-11-28T23:40:11.833561+00:00",
   "matches": [
     {
       "id": "team-china-1111812",
@@ -23238,9 +23238,9 @@
       "league": "NBA",
       "startsAt": "2026-11-29T06:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 87,
+      "awayScore": 54,
       "homeTeam": {
         "id": "nba-19",
         "name": "魔术",
@@ -23271,9 +23271,9 @@
       "league": "NBA",
       "startsAt": "2026-11-29T07:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 42,
+      "awayScore": 23,
       "homeTeam": {
         "id": "nba-17",
         "name": "篮网",
@@ -38945,35 +38945,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:52:52.472910+00:00"
+      "updatedAt": "2026-11-28T23:40:06.370153+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:52:53.319426+00:00"
+      "updatedAt": "2026-11-28T23:40:07.143407+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:53:00.813665+00:00"
+      "updatedAt": "2026-11-28T23:40:11.390147+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:53:01.081999+00:00"
+      "updatedAt": "2026-11-28T23:40:11.484736+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:53:01.348697+00:00"
+      "updatedAt": "2026-11-28T23:40:11.579164+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:53:01.599479+00:00"
+      "updatedAt": "2026-11-28T23:40:11.669903+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:53:01.861621+00:00"
+      "updatedAt": "2026-11-28T23:40:11.719047+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-11-28T16:53:02.125527+00:00"
+      "updatedAt": "2026-11-28T23:40:11.833196+00:00"
     }
   },
   "errors": []
