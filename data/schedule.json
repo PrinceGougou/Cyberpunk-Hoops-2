@@ -1,72 +1,6 @@
 {
-  "generatedAt": "2026-11-30T08:22:16.442160+00:00",
+  "generatedAt": "2026-11-30T23:23:26.755782+00:00",
   "matches": [
-    {
-      "id": "team-china-1111812",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-03T19:30:00+08:00",
-      "venue": "湖南省长沙市 · 2026年中国男篮热身赛（vs KK FMP俱乐部） · 热身赛 第1场",
-      "status": "FINISHED",
-      "homeScore": 82,
-      "awayScore": 78,
-      "homeTeam": {
-        "id": "team-china-848",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22171",
-        "name": "KK FMP俱乐部",
-        "nameZh": "KK FMP俱乐部",
-        "abbreviation": "KK F",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2719&seasonId=2201&competitionId=176&teamId=848&type=5"
-    },
-    {
-      "id": "team-china-1111813",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-04T19:30:00+08:00",
-      "venue": "湖南省长沙市 · 2026年中国男篮热身赛（vs KK FMP俱乐部） · 热身赛 第2场",
-      "status": "FINISHED",
-      "homeScore": 81,
-      "awayScore": 82,
-      "homeTeam": {
-        "id": "team-china-848",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22171",
-        "name": "KK FMP俱乐部",
-        "nameZh": "KK FMP俱乐部",
-        "abbreviation": "KK F",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2719&seasonId=2201&competitionId=176&teamId=848&type=5"
-    },
     {
       "id": "lol-115548128963037563",
       "league": "LOL_LCK",
@@ -39704,35 +39638,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:07.906481+00:00"
+      "updatedAt": "2026-11-30T23:23:21.042423+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:08.802082+00:00"
+      "updatedAt": "2026-11-30T23:23:21.954720+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:15.409777+00:00"
+      "updatedAt": "2026-11-30T23:23:25.729232+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:15.673257+00:00"
+      "updatedAt": "2026-11-30T23:23:25.960537+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:15.929288+00:00"
+      "updatedAt": "2026-11-30T23:23:26.084087+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:16.059108+00:00"
+      "updatedAt": "2026-11-30T23:23:26.296204+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:16.306686+00:00"
+      "updatedAt": "2026-11-30T23:23:26.529214+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-11-30T08:22:16.441711+00:00"
+      "updatedAt": "2026-11-30T23:23:26.755284+00:00"
     }
   },
   "errors": []
