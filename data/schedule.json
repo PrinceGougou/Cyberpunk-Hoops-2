@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T09:40:02.896411+00:00",
+  "generatedAt": "2026-12-04T19:03:40.847810+00:00",
   "matches": [
     {
       "id": "lol-115548128963037575",
@@ -99,105 +99,6 @@
       "galleryUrl": "",
       "broadcastProvider": "LoL Esports (Riot Games)",
       "sourceUrl": "https://lolesports.com/en-US/?leagues=lck"
-    },
-    {
-      "id": "team-china-1112398",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-21T19:30:00+08:00",
-      "venue": "浙江省杭州市 · 2026年中国男篮热身赛 · 热身赛 第1场",
-      "status": "FINISHED",
-      "homeScore": 91,
-      "awayScore": 81,
-      "homeTeam": {
-        "id": "team-china-848",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-492",
-        "name": "澳大利亚男篮",
-        "nameZh": "澳大利亚男篮",
-        "abbreviation": "澳大利亚",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2732&seasonId=2210&competitionId=176&teamId=848&type=5"
-    },
-    {
-      "id": "team-china-1112399",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-22T19:30:00+08:00",
-      "venue": "浙江省杭州市 · 2026年中国男篮热身赛 · 热身赛 第2场",
-      "status": "FINISHED",
-      "homeScore": 78,
-      "awayScore": 69,
-      "homeTeam": {
-        "id": "team-china-492",
-        "name": "澳大利亚男篮",
-        "nameZh": "澳大利亚男篮",
-        "abbreviation": "澳大利亚",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22219",
-        "name": "荷兰男篮",
-        "nameZh": "荷兰男篮",
-        "abbreviation": "荷兰男篮",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2732&seasonId=2210&competitionId=176&teamId=848&type=5"
-    },
-    {
-      "id": "team-china-1112400",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-23T19:30:00+08:00",
-      "venue": "浙江省杭州市 · 2026年中国男篮热身赛 · 热身赛 第3场",
-      "status": "FINISHED",
-      "homeScore": 65,
-      "awayScore": 60,
-      "homeTeam": {
-        "id": "team-china-848",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22219",
-        "name": "荷兰男篮",
-        "nameZh": "荷兰男篮",
-        "abbreviation": "荷兰男篮",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2732&seasonId=2210&competitionId=176&teamId=848&type=5"
     },
     {
       "id": "lol-115570934355614497",
@@ -3203,39 +3104,6 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110177"
     },
     {
-      "id": "team-china-1113575",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-08-13T19:30:00+08:00",
-      "venue": "广东佛山 · 2026中国男篮热身赛（vs乌拉圭男篮） · 热身赛 第1场",
-      "status": "FINISHED",
-      "homeScore": 83,
-      "awayScore": 78,
-      "homeTeam": {
-        "id": "team-china-22298",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22299",
-        "name": "乌拉圭男篮",
-        "nameZh": "乌拉圭男篮",
-        "abbreviation": "乌拉圭男",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2753&seasonId=2238&competitionId=176&teamId=22298&type=5"
-    },
-    {
       "id": "cba-100008-100110178",
       "league": "CBA",
       "startsAt": "2026-08-13T20:00:00+08:00",
@@ -3698,39 +3566,6 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110181"
     },
     {
-      "id": "team-china-1113576",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-08-15T19:30:00+08:00",
-      "venue": "广东佛山 · 2026中国男篮热身赛（vs乌拉圭男篮） · 热身赛 第2场",
-      "status": "FINISHED",
-      "homeScore": 72,
-      "awayScore": 91,
-      "homeTeam": {
-        "id": "team-china-22298",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22299",
-        "name": "乌拉圭男篮",
-        "nameZh": "乌拉圭男篮",
-        "abbreviation": "乌拉圭男",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2753&seasonId=2238&competitionId=176&teamId=22298&type=5"
-    },
-    {
       "id": "cba-100008-100110182",
       "league": "CBA",
       "startsAt": "2026-08-15T20:00:00+08:00",
@@ -3993,39 +3828,6 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110294",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110294"
-    },
-    {
-      "id": "team-china-1113577",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-08-17T19:30:00+08:00",
-      "venue": "广东佛山 · 2026中国男篮热身赛（vs乌拉圭男篮） · 热身赛 第3场",
-      "status": "FINISHED",
-      "homeScore": 77,
-      "awayScore": 84,
-      "homeTeam": {
-        "id": "team-china-22298",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22300",
-        "name": "新西兰男篮",
-        "nameZh": "新西兰男篮",
-        "abbreviation": "新西兰男",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2753&seasonId=2238&competitionId=176&teamId=22298&type=5"
     },
     {
       "id": "lol-116566854547835344",
@@ -24558,9 +24360,9 @@
       "league": "CBA",
       "startsAt": "2026-12-04T19:35:00+08:00",
       "venue": "CBA常规赛第9轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 87,
+      "awayScore": 73,
       "homeTeam": {
         "id": "cba-40321",
         "name": "江苏肯帝亚",
@@ -24591,9 +24393,9 @@
       "league": "CBA",
       "startsAt": "2026-12-04T19:35:00+08:00",
       "venue": "CBA常规赛第9轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 114,
+      "awayScore": 106,
       "homeTeam": {
         "id": "cba-40311",
         "name": "长白山恩都里",
@@ -24624,9 +24426,9 @@
       "league": "CBA",
       "startsAt": "2026-12-04T19:35:00+08:00",
       "venue": "CBA常规赛第9轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 106,
+      "awayScore": 110,
       "homeTeam": {
         "id": "cba-61596",
         "name": "宁波町渥",
@@ -24657,9 +24459,9 @@
       "league": "CBA",
       "startsAt": "2026-12-04T19:35:00+08:00",
       "venue": "CBA常规赛第9轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 99,
+      "awayScore": 78,
       "homeTeam": {
         "id": "cba-40305",
         "name": "浙江浙商证券",
@@ -24690,9 +24492,9 @@
       "league": "CBA",
       "startsAt": "2026-12-04T20:00:00+08:00",
       "venue": "CBA常规赛第9轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 82,
+      "awayScore": 78,
       "homeTeam": {
         "id": "cba-40313",
         "name": "广东东阳光",
@@ -24723,9 +24525,9 @@
       "league": "CBA",
       "startsAt": "2026-12-04T20:00:00+08:00",
       "venue": "CBA常规赛第9轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 99,
+      "awayScore": 87,
       "homeTeam": {
         "id": "cba-40310",
         "name": "新疆广汇能源",
@@ -29669,39 +29471,6 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600399"
     },
     {
-      "id": "cba-100008-100110799",
-      "league": "CBA",
-      "startsAt": "2026-12-20T19:35:00+08:00",
-      "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-40318",
-        "name": "山东高速",
-        "nameZh": "山东高速",
-        "abbreviation": "山东高",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40314",
-        "name": "深圳马可波罗",
-        "nameZh": "深圳马可波罗",
-        "abbreviation": "深圳马",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110799",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110799",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110799"
-    },
-    {
       "id": "cba-100008-100110793",
       "league": "CBA",
       "startsAt": "2026-12-20T19:35:00+08:00",
@@ -29735,7 +29504,7 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110793"
     },
     {
-      "id": "cba-100008-100110796",
+      "id": "cba-100008-100110799",
       "league": "CBA",
       "startsAt": "2026-12-20T19:35:00+08:00",
       "venue": "CBA常规赛第16轮",
@@ -29743,29 +29512,29 @@
       "homeScore": null,
       "awayScore": null,
       "homeTeam": {
-        "id": "cba-40320",
-        "name": "青岛崂山啤酒",
-        "nameZh": "青岛崂山啤酒",
-        "abbreviation": "青岛崂",
+        "id": "cba-40318",
+        "name": "山东高速",
+        "nameZh": "山东高速",
+        "abbreviation": "山东高",
         "primaryColor": "#00f0ff",
         "secondaryColor": "#bc00dd",
         "group": "CBA",
         "roster": []
       },
       "awayTeam": {
-        "id": "cba-61596",
-        "name": "宁波町渥",
-        "nameZh": "宁波町渥",
-        "abbreviation": "宁波町",
+        "id": "cba-40314",
+        "name": "深圳马可波罗",
+        "nameZh": "深圳马可波罗",
+        "abbreviation": "深圳马",
         "primaryColor": "#ff0055",
         "secondaryColor": "#f8ff00",
         "group": "CBA",
         "roster": []
       },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110796",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110796",
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110799",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110799",
       "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110796"
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110799"
     },
     {
       "id": "cba-100008-100110803",
@@ -29832,6 +29601,39 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110807",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110807"
+    },
+    {
+      "id": "cba-100008-100110796",
+      "league": "CBA",
+      "startsAt": "2026-12-20T19:35:00+08:00",
+      "venue": "CBA常规赛第16轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-40320",
+        "name": "青岛崂山啤酒",
+        "nameZh": "青岛崂山啤酒",
+        "abbreviation": "青岛崂",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-61596",
+        "name": "宁波町渥",
+        "nameZh": "宁波町渥",
+        "abbreviation": "宁波町",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110796",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110796",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110796"
     },
     {
       "id": "nba-100000-10022600400",
@@ -30164,39 +29966,6 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600409"
     },
     {
-      "id": "cba-100008-100110832",
-      "league": "CBA",
-      "startsAt": "2026-12-21T19:35:00+08:00",
-      "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-40312",
-        "name": "浙江稠州金租",
-        "nameZh": "浙江稠州金租",
-        "abbreviation": "浙江稠",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40317",
-        "name": "山西汾酒",
-        "nameZh": "山西汾酒",
-        "abbreviation": "山西汾",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110832",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110832",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110832"
-    },
-    {
       "id": "cba-100008-100110813",
       "league": "CBA",
       "startsAt": "2026-12-21T19:35:00+08:00",
@@ -30294,6 +30063,39 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110825",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110825"
+    },
+    {
+      "id": "cba-100008-100110832",
+      "league": "CBA",
+      "startsAt": "2026-12-21T19:35:00+08:00",
+      "venue": "CBA常规赛第16轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-40312",
+        "name": "浙江稠州金租",
+        "nameZh": "浙江稠州金租",
+        "abbreviation": "浙江稠",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-40317",
+        "name": "山西汾酒",
+        "nameZh": "山西汾酒",
+        "abbreviation": "山西汾",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110832",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110832",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110832"
     },
     {
       "id": "cba-100008-100110830",
@@ -41255,36 +41057,38 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:39:58.499331+00:00"
+      "updatedAt": "2026-12-04T19:03:08.266701+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:39:59.272408+00:00"
+      "updatedAt": "2026-12-04T19:03:09.016143+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
-      "mode": "live",
-      "updatedAt": "2026-12-04T09:40:02.593366+00:00"
+      "mode": "unavailable",
+      "message": "HTTPSConnectionPool(host='www.cba.net.cn', port=443): Read timed out. (read timeout=30)"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:40:02.658127+00:00"
+      "updatedAt": "2026-12-04T19:03:40.429514+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:40:02.708659+00:00"
+      "updatedAt": "2026-12-04T19:03:40.555799+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:40:02.761222+00:00"
+      "updatedAt": "2026-12-04T19:03:40.624443+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:40:02.849009+00:00"
+      "updatedAt": "2026-12-04T19:03:40.731654+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-04T09:40:02.896035+00:00"
+      "updatedAt": "2026-12-04T19:03:40.847330+00:00"
     }
   },
-  "errors": []
+  "errors": [
+    "CHINA_MEN_OFFICIAL: HTTPSConnectionPool(host='www.cba.net.cn', port=443): Read timed out. (read timeout=30)"
+  ]
 }
