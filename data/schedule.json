@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T03:29:58.164083+00:00",
+  "generatedAt": "2026-12-07T15:19:07.672899+00:00",
   "matches": [
     {
       "id": "lol-115548128963037575",
@@ -25218,9 +25218,9 @@
       "league": "NBA",
       "startsAt": "2026-12-07T10:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 56,
-      "awayScore": 67,
+      "status": "FINISHED",
+      "homeScore": 102,
+      "awayScore": 115,
       "homeTeam": {
         "id": "nba-23",
         "name": "国王",
@@ -25251,9 +25251,9 @@
       "league": "CBA",
       "startsAt": "2026-12-07T19:35:00+08:00",
       "venue": "CBA常规赛第10轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 91,
+      "awayScore": 89,
       "homeTeam": {
         "id": "cba-40316",
         "name": "天津先行者",
@@ -25284,9 +25284,9 @@
       "league": "CBA",
       "startsAt": "2026-12-07T19:35:00+08:00",
       "venue": "CBA常规赛第10轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 106,
+      "awayScore": 80,
       "homeTeam": {
         "id": "cba-40323",
         "name": "北京控股",
@@ -25317,9 +25317,9 @@
       "league": "CBA",
       "startsAt": "2026-12-07T19:35:00+08:00",
       "venue": "CBA常规赛第10轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 110,
+      "awayScore": 103,
       "homeTeam": {
         "id": "cba-40307",
         "name": "福建晋江文旅",
@@ -25350,9 +25350,9 @@
       "league": "CBA",
       "startsAt": "2026-12-07T19:35:00+08:00",
       "venue": "CBA常规赛第10轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 91,
+      "awayScore": 84,
       "homeTeam": {
         "id": "cba-40317",
         "name": "山西汾酒",
@@ -25383,9 +25383,9 @@
       "league": "CBA",
       "startsAt": "2026-12-07T19:35:00+08:00",
       "venue": "CBA常规赛第10轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 80,
+      "awayScore": 92,
       "homeTeam": {
         "id": "cba-40314",
         "name": "深圳马可波罗",
@@ -25416,9 +25416,9 @@
       "league": "CBA",
       "startsAt": "2026-12-07T20:00:00+08:00",
       "venue": "CBA常规赛第10轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 81,
+      "awayScore": 75,
       "homeTeam": {
         "id": "cba-40310",
         "name": "新疆广汇能源",
@@ -42377,35 +42377,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:52.226284+00:00"
+      "updatedAt": "2026-12-07T15:18:57.254485+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:53.022169+00:00"
+      "updatedAt": "2026-12-07T15:18:58.271512+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:57.525486+00:00"
+      "updatedAt": "2026-12-07T15:19:06.648915+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:57.764891+00:00"
+      "updatedAt": "2026-12-07T15:19:06.953987+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:57.879904+00:00"
+      "updatedAt": "2026-12-07T15:19:07.061727+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:57.987038+00:00"
+      "updatedAt": "2026-12-07T15:19:07.195196+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:58.056746+00:00"
+      "updatedAt": "2026-12-07T15:19:07.427702+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-07T03:29:58.163665+00:00"
+      "updatedAt": "2026-12-07T15:19:07.672417+00:00"
     }
   },
   "errors": []
