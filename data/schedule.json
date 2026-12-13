@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T06:24:57.925477+00:00",
+  "generatedAt": "2026-12-13T23:46:44.571938+00:00",
   "matches": [
     {
       "id": "team-china-1112398",
@@ -26736,9 +26736,9 @@
       "league": "CBA",
       "startsAt": "2026-12-13T19:35:00+08:00",
       "venue": "CBA常规赛第13轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 75,
+      "awayScore": 89,
       "homeTeam": {
         "id": "cba-40322",
         "name": "南京同曦宙光",
@@ -26769,9 +26769,9 @@
       "league": "CBA",
       "startsAt": "2026-12-13T19:35:00+08:00",
       "venue": "CBA常规赛第13轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 63,
+      "awayScore": 94,
       "homeTeam": {
         "id": "cba-61596",
         "name": "宁波町渥",
@@ -26802,9 +26802,9 @@
       "league": "CBA",
       "startsAt": "2026-12-13T19:35:00+08:00",
       "venue": "CBA常规赛第13轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 92,
+      "awayScore": 83,
       "homeTeam": {
         "id": "cba-40317",
         "name": "山西汾酒",
@@ -26835,9 +26835,9 @@
       "league": "CBA",
       "startsAt": "2026-12-13T19:35:00+08:00",
       "venue": "CBA常规赛第13轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 94,
+      "awayScore": 82,
       "homeTeam": {
         "id": "cba-40314",
         "name": "深圳马可波罗",
@@ -26868,9 +26868,9 @@
       "league": "NBA",
       "startsAt": "2026-12-14T04:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 115,
+      "awayScore": 105,
       "homeTeam": {
         "id": "nba-2",
         "name": "凯尔特人",
@@ -26901,9 +26901,9 @@
       "league": "NBA",
       "startsAt": "2026-12-14T04:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 110,
+      "awayScore": 116,
       "homeTeam": {
         "id": "nba-28",
         "name": "猛龙",
@@ -26934,9 +26934,9 @@
       "league": "NBA",
       "startsAt": "2026-12-14T06:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 78,
+      "awayScore": 89,
       "homeTeam": {
         "id": "nba-8",
         "name": "活塞",
@@ -26967,9 +26967,9 @@
       "league": "NBA",
       "startsAt": "2026-12-14T07:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 33,
+      "awayScore": 39,
       "homeTeam": {
         "id": "nba-10",
         "name": "火箭",
@@ -44456,35 +44456,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:52.176426+00:00"
+      "updatedAt": "2026-12-13T23:46:38.882874+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:53.198148+00:00"
+      "updatedAt": "2026-12-13T23:46:39.830540+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:56.931649+00:00"
+      "updatedAt": "2026-12-13T23:46:43.430840+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:57.163697+00:00"
+      "updatedAt": "2026-12-13T23:46:43.798410+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:57.180115+00:00"
+      "updatedAt": "2026-12-13T23:46:44.044022+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:57.434849+00:00"
+      "updatedAt": "2026-12-13T23:46:44.267860+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:57.673023+00:00"
+      "updatedAt": "2026-12-13T23:46:44.472351+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-13T06:24:57.925221+00:00"
+      "updatedAt": "2026-12-13T23:46:44.571531+00:00"
     }
   },
   "errors": []
