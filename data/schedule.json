@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T00:03:19.486978+00:00",
+  "generatedAt": "2026-12-17T05:50:49.932652+00:00",
   "matches": [
     {
       "id": "team-china-1112398",
@@ -27825,9 +27825,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 114,
+      "awayScore": 119,
       "homeTeam": {
         "id": "nba-27",
         "name": "奇才",
@@ -27858,9 +27858,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 86,
+      "awayScore": 109,
       "homeTeam": {
         "id": "nba-12",
         "name": "快船",
@@ -27891,9 +27891,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 120,
+      "awayScore": 108,
       "homeTeam": {
         "id": "nba-21",
         "name": "太阳",
@@ -27924,9 +27924,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 106,
+      "awayScore": 129,
       "homeTeam": {
         "id": "nba-9",
         "name": "勇士",
@@ -27957,9 +27957,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 130,
+      "awayScore": 112,
       "homeTeam": {
         "id": "nba-5",
         "name": "骑士",
@@ -27990,9 +27990,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 124,
+      "awayScore": 118,
       "homeTeam": {
         "id": "nba-6",
         "name": "独行侠",
@@ -28023,9 +28023,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T08:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 106,
+      "awayScore": 93,
       "homeTeam": {
         "id": "nba-24",
         "name": "马刺",
@@ -28056,9 +28056,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 96,
+      "awayScore": 131,
       "homeTeam": {
         "id": "nba-26",
         "name": "爵士",
@@ -28089,9 +28089,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 106,
+      "awayScore": 113,
       "homeTeam": {
         "id": "nba-14",
         "name": "热火",
@@ -28122,9 +28122,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 114,
+      "awayScore": 113,
       "homeTeam": {
         "id": "nba-18",
         "name": "尼克斯",
@@ -28155,9 +28155,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 102,
+      "awayScore": 113,
       "homeTeam": {
         "id": "nba-23",
         "name": "国王",
@@ -28188,9 +28188,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T09:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 111,
+      "awayScore": 122,
       "homeTeam": {
         "id": "nba-15",
         "name": "雄鹿",
@@ -28221,9 +28221,9 @@
       "league": "NBA",
       "startsAt": "2026-12-17T10:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 121,
+      "awayScore": 118,
       "homeTeam": {
         "id": "nba-13",
         "name": "湖人",
@@ -45809,35 +45809,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:13.705474+00:00"
+      "updatedAt": "2026-12-17T05:50:41.888151+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:14.615774+00:00"
+      "updatedAt": "2026-12-17T05:50:42.915608+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:18.162540+00:00"
+      "updatedAt": "2026-12-17T05:50:48.832400+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:18.574303+00:00"
+      "updatedAt": "2026-12-17T05:50:49.168807+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:18.817914+00:00"
+      "updatedAt": "2026-12-17T05:50:49.397102+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:18.970700+00:00"
+      "updatedAt": "2026-12-17T05:50:49.628070+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:19.221937+00:00"
+      "updatedAt": "2026-12-17T05:50:49.733994+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-17T00:03:19.486486+00:00"
+      "updatedAt": "2026-12-17T05:50:49.932103+00:00"
     }
   },
   "errors": []
