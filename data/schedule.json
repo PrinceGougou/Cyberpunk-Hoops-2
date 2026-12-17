@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:50:49.932652+00:00",
+  "generatedAt": "2026-12-17T13:01:21.560081+00:00",
   "matches": [
     {
       "id": "team-china-1112398",
@@ -28254,9 +28254,9 @@
       "league": "CBA",
       "startsAt": "2026-12-17T19:35:00+08:00",
       "venue": "CBA常规赛第14轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 72,
+      "awayScore": 88,
       "homeTeam": {
         "id": "cba-40307",
         "name": "福建晋江文旅",
@@ -28287,9 +28287,9 @@
       "league": "CBA",
       "startsAt": "2026-12-17T19:35:00+08:00",
       "venue": "CBA常规赛第14轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 46,
+      "awayScore": 57,
       "homeTeam": {
         "id": "cba-40313",
         "name": "广东东阳光",
@@ -45809,35 +45809,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:41.888151+00:00"
+      "updatedAt": "2026-12-17T13:01:15.030024+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:42.915608+00:00"
+      "updatedAt": "2026-12-17T13:01:15.772867+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:48.832400+00:00"
+      "updatedAt": "2026-12-17T13:01:20.978533+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:49.168807+00:00"
+      "updatedAt": "2026-12-17T13:01:21.173051+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:49.397102+00:00"
+      "updatedAt": "2026-12-17T13:01:21.260496+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:49.628070+00:00"
+      "updatedAt": "2026-12-17T13:01:21.376880+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:49.733994+00:00"
+      "updatedAt": "2026-12-17T13:01:21.481634+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-17T05:50:49.932103+00:00"
+      "updatedAt": "2026-12-17T13:01:21.559636+00:00"
     }
   },
   "errors": []
