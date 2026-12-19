@@ -1,105 +1,6 @@
 {
-  "generatedAt": "2026-12-19T12:04:25.848512+00:00",
+  "generatedAt": "2026-12-19T17:02:54.446964+00:00",
   "matches": [
-    {
-      "id": "team-china-1112398",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-21T19:30:00+08:00",
-      "venue": "浙江省杭州市 · 2026年中国男篮热身赛 · 热身赛 第1场",
-      "status": "FINISHED",
-      "homeScore": 91,
-      "awayScore": 81,
-      "homeTeam": {
-        "id": "team-china-848",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-492",
-        "name": "澳大利亚男篮",
-        "nameZh": "澳大利亚男篮",
-        "abbreviation": "澳大利亚",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2732&seasonId=2210&competitionId=176&teamId=848&type=5"
-    },
-    {
-      "id": "team-china-1112399",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-22T19:30:00+08:00",
-      "venue": "浙江省杭州市 · 2026年中国男篮热身赛 · 热身赛 第2场",
-      "status": "FINISHED",
-      "homeScore": 78,
-      "awayScore": 69,
-      "homeTeam": {
-        "id": "team-china-492",
-        "name": "澳大利亚男篮",
-        "nameZh": "澳大利亚男篮",
-        "abbreviation": "澳大利亚",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22219",
-        "name": "荷兰男篮",
-        "nameZh": "荷兰男篮",
-        "abbreviation": "荷兰男篮",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2732&seasonId=2210&competitionId=176&teamId=848&type=5"
-    },
-    {
-      "id": "team-china-1112400",
-      "league": "TEAM_CHINA",
-      "startsAt": "2026-06-23T19:30:00+08:00",
-      "venue": "浙江省杭州市 · 2026年中国男篮热身赛 · 热身赛 第3场",
-      "status": "FINISHED",
-      "homeScore": 65,
-      "awayScore": 60,
-      "homeTeam": {
-        "id": "team-china-848",
-        "name": "中国男篮",
-        "nameZh": "中国男篮",
-        "abbreviation": "中国男篮",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "team-china-22219",
-        "name": "荷兰男篮",
-        "nameZh": "荷兰男篮",
-        "abbreviation": "荷兰男篮",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "TEAM_CHINA",
-        "roster": []
-      },
-      "videoHighlightUrl": "",
-      "galleryUrl": "",
-      "broadcastProvider": "中国篮球协会官网",
-      "sourceUrl": "https://www.cba.net.cn/gjdscsg/index.jhtml?matchId=2732&seasonId=2210&competitionId=176&teamId=848&type=5"
-    },
     {
       "id": "lol-115570934355614497",
       "league": "LOL_INTL",
@@ -29046,9 +28947,9 @@
       "league": "CBA",
       "startsAt": "2026-12-19T19:35:00+08:00",
       "venue": "CBA常规赛第15轮",
-      "status": "LIVE",
-      "homeScore": 16,
-      "awayScore": 22,
+      "status": "FINISHED",
+      "homeScore": 83,
+      "awayScore": 89,
       "homeTeam": {
         "id": "cba-40307",
         "name": "福建晋江文旅",
@@ -29079,9 +28980,9 @@
       "league": "CBA",
       "startsAt": "2026-12-19T19:35:00+08:00",
       "venue": "CBA常规赛第15轮",
-      "status": "LIVE",
-      "homeScore": 32,
-      "awayScore": 25,
+      "status": "FINISHED",
+      "homeScore": 103,
+      "awayScore": 98,
       "homeTeam": {
         "id": "cba-40313",
         "name": "广东东阳光",
@@ -29112,9 +29013,9 @@
       "league": "CBA",
       "startsAt": "2026-12-19T19:35:00+08:00",
       "venue": "CBA常规赛第15轮",
-      "status": "LIVE",
-      "homeScore": 31,
-      "awayScore": 20,
+      "status": "FINISHED",
+      "homeScore": 101,
+      "awayScore": 79,
       "homeTeam": {
         "id": "cba-40305",
         "name": "浙江浙商证券",
@@ -35246,6 +35147,39 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110720"
     },
     {
+      "id": "cba-100008-100110722",
+      "league": "CBA",
+      "startsAt": "2027-01-04T19:35:00+08:00",
+      "venue": "CBA常规赛第22轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-40307",
+        "name": "福建晋江文旅",
+        "nameZh": "福建晋江文旅",
+        "abbreviation": "福建晋",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-40313",
+        "name": "广东东阳光",
+        "nameZh": "广东东阳光",
+        "abbreviation": "广东东",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110722",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110722",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110722"
+    },
+    {
       "id": "cba-100008-100110727",
       "league": "CBA",
       "startsAt": "2027-01-04T19:35:00+08:00",
@@ -35343,39 +35277,6 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110733",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110733"
-    },
-    {
-      "id": "cba-100008-100110722",
-      "league": "CBA",
-      "startsAt": "2027-01-04T19:35:00+08:00",
-      "venue": "CBA常规赛第22轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-40307",
-        "name": "福建晋江文旅",
-        "nameZh": "福建晋江文旅",
-        "abbreviation": "福建晋",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40313",
-        "name": "广东东阳光",
-        "nameZh": "广东东阳光",
-        "abbreviation": "广东东",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110722",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110722",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110722"
     },
     {
       "id": "nba-100000-10022600510",
@@ -46568,35 +46469,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:17.565679+00:00"
+      "updatedAt": "2026-12-19T17:02:49.280980+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:18.585048+00:00"
+      "updatedAt": "2026-12-19T17:02:50.220025+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:24.927634+00:00"
+      "updatedAt": "2026-12-19T17:02:53.365952+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:25.304591+00:00"
+      "updatedAt": "2026-12-19T17:02:53.670435+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:25.408373+00:00"
+      "updatedAt": "2026-12-19T17:02:53.835089+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:25.625570+00:00"
+      "updatedAt": "2026-12-19T17:02:54.097347+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:25.738882+00:00"
+      "updatedAt": "2026-12-19T17:02:54.281458+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-19T12:04:25.848024+00:00"
+      "updatedAt": "2026-12-19T17:02:54.446521+00:00"
     }
   },
   "errors": []
