@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:56:24.396965+00:00",
+  "generatedAt": "2026-12-20T08:08:55.974749+00:00",
   "matches": [
     {
       "id": "lol-115570934355614497",
@@ -29046,9 +29046,9 @@
       "league": "NBA",
       "startsAt": "2026-12-20T07:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 85,
-      "awayScore": 88,
+      "status": "FINISHED",
+      "homeScore": 119,
+      "awayScore": 108,
       "homeTeam": {
         "id": "nba-22",
         "name": "开拓者",
@@ -29079,9 +29079,9 @@
       "league": "NBA",
       "startsAt": "2026-12-20T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 38,
-      "awayScore": 43,
+      "status": "FINISHED",
+      "homeScore": 91,
+      "awayScore": 99,
       "homeTeam": {
         "id": "nba-19",
         "name": "魔术",
@@ -29112,9 +29112,9 @@
       "league": "NBA",
       "startsAt": "2026-12-20T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 107,
+      "awayScore": 128,
       "homeTeam": {
         "id": "nba-4",
         "name": "公牛",
@@ -29145,9 +29145,9 @@
       "league": "NBA",
       "startsAt": "2026-12-20T10:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 114,
+      "awayScore": 106,
       "homeTeam": {
         "id": "nba-13",
         "name": "湖人",
@@ -46733,35 +46733,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:20.108857+00:00"
+      "updatedAt": "2026-12-20T08:08:51.883885+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:21.134512+00:00"
+      "updatedAt": "2026-12-20T08:08:52.657997+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:23.628875+00:00"
+      "updatedAt": "2026-12-20T08:08:55.364278+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:23.885462+00:00"
+      "updatedAt": "2026-12-20T08:08:55.563388+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:23.991026+00:00"
+      "updatedAt": "2026-12-20T08:08:55.664054+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:24.087942+00:00"
+      "updatedAt": "2026-12-20T08:08:55.761513+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:24.223461+00:00"
+      "updatedAt": "2026-12-20T08:08:55.861593+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-20T00:56:24.396455+00:00"
+      "updatedAt": "2026-12-20T08:08:55.974262+00:00"
     }
   },
   "errors": []
