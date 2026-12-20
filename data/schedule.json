@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T20:04:14.555672+00:00",
+  "generatedAt": "2026-12-20T23:33:25.278325+00:00",
   "matches": [
     {
       "id": "lol-115570934355614497",
@@ -29343,9 +29343,9 @@
       "league": "NBA",
       "startsAt": "2026-12-21T04:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 102,
+      "awayScore": 105,
       "homeTeam": {
         "id": "nba-27",
         "name": "奇才",
@@ -29376,9 +29376,9 @@
       "league": "NBA",
       "startsAt": "2026-12-21T04:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 106,
+      "awayScore": 108,
       "homeTeam": {
         "id": "nba-10",
         "name": "火箭",
@@ -29409,9 +29409,9 @@
       "league": "NBA",
       "startsAt": "2026-12-21T05:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 105,
+      "awayScore": 96,
       "homeTeam": {
         "id": "nba-21",
         "name": "太阳",
@@ -29442,9 +29442,9 @@
       "league": "NBA",
       "startsAt": "2026-12-21T07:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 22,
+      "awayScore": 17,
       "homeTeam": {
         "id": "nba-26",
         "name": "爵士",
@@ -29475,9 +29475,9 @@
       "league": "NBA",
       "startsAt": "2026-12-21T07:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 19,
+      "awayScore": 33,
       "homeTeam": {
         "id": "nba-23",
         "name": "国王",
@@ -38513,42 +38513,9 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600575"
     },
     {
-      "id": "nba-100000-10022600576",
-      "league": "NBA",
-      "startsAt": "2027-01-13T11:00:00+08:00",
-      "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "nba-19",
-        "name": "魔术",
-        "nameZh": "魔术",
-        "abbreviation": "魔术",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "NBA_EAST",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "nba-22",
-        "name": "开拓者",
-        "nameZh": "开拓者",
-        "abbreviation": "开拓者",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "NBA_WEST",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600576",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600576",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600576"
-    },
-    {
       "id": "nba-100000-10022600577",
       "league": "NBA",
-      "startsAt": "2027-01-13T12:00:00+08:00",
+      "startsAt": "2027-01-13T11:00:00+08:00",
       "venue": "NBA常规赛",
       "status": "UPCOMING",
       "homeScore": null,
@@ -38577,6 +38544,39 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600577",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600577"
+    },
+    {
+      "id": "nba-100000-10022600576",
+      "league": "NBA",
+      "startsAt": "2027-01-13T12:00:00+08:00",
+      "venue": "NBA常规赛",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "nba-19",
+        "name": "魔术",
+        "nameZh": "魔术",
+        "abbreviation": "魔术",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "NBA_EAST",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "nba-22",
+        "name": "开拓者",
+        "nameZh": "开拓者",
+        "abbreviation": "开拓者",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "NBA_WEST",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600576",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600576",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600576"
     },
     {
       "id": "cba-100008-100110878",
@@ -46733,35 +46733,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:10.118123+00:00"
+      "updatedAt": "2026-12-20T23:33:21.348312+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:10.992231+00:00"
+      "updatedAt": "2026-12-20T23:33:22.217931+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:13.595191+00:00"
+      "updatedAt": "2026-12-20T23:33:24.624035+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:13.833397+00:00"
+      "updatedAt": "2026-12-20T23:33:24.806568+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:14.112092+00:00"
+      "updatedAt": "2026-12-20T23:33:24.958034+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:14.267973+00:00"
+      "updatedAt": "2026-12-20T23:33:25.031319+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:14.419424+00:00"
+      "updatedAt": "2026-12-20T23:33:25.100907+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-20T20:04:14.555167+00:00"
+      "updatedAt": "2026-12-20T23:33:25.277949+00:00"
     }
   },
   "errors": []
