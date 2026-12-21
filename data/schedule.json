@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T05:39:26.143333+00:00",
+  "generatedAt": "2026-12-21T15:17:31.133634+00:00",
   "matches": [
     {
       "id": "lol-115570934355614497",
@@ -29673,9 +29673,9 @@
       "league": "CBA",
       "startsAt": "2026-12-21T19:35:00+08:00",
       "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 68,
+      "awayScore": 83,
       "homeTeam": {
         "id": "cba-40323",
         "name": "北京控股",
@@ -29706,9 +29706,9 @@
       "league": "CBA",
       "startsAt": "2026-12-21T19:35:00+08:00",
       "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 98,
+      "awayScore": 87,
       "homeTeam": {
         "id": "cba-40307",
         "name": "福建晋江文旅",
@@ -29739,9 +29739,9 @@
       "league": "CBA",
       "startsAt": "2026-12-21T19:35:00+08:00",
       "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 70,
+      "awayScore": 86,
       "homeTeam": {
         "id": "cba-40304",
         "name": "四川锦城",
@@ -29772,9 +29772,9 @@
       "league": "CBA",
       "startsAt": "2026-12-21T19:35:00+08:00",
       "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 103,
+      "awayScore": 91,
       "homeTeam": {
         "id": "cba-40312",
         "name": "浙江稠州金租",
@@ -29805,9 +29805,9 @@
       "league": "CBA",
       "startsAt": "2026-12-21T20:00:00+08:00",
       "venue": "CBA常规赛第16轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 83,
+      "awayScore": 87,
       "homeTeam": {
         "id": "cba-40310",
         "name": "新疆广汇能源",
@@ -46931,35 +46931,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:22.753258+00:00"
+      "updatedAt": "2026-12-21T15:17:24.629746+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:23.699870+00:00"
+      "updatedAt": "2026-12-21T15:17:25.465538+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:25.694083+00:00"
+      "updatedAt": "2026-12-21T15:17:30.689145+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:25.786194+00:00"
+      "updatedAt": "2026-12-21T15:17:30.862140+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:25.845353+00:00"
+      "updatedAt": "2026-12-21T15:17:30.912261+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:25.916759+00:00"
+      "updatedAt": "2026-12-21T15:17:30.965021+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:26.047430+00:00"
+      "updatedAt": "2026-12-21T15:17:31.015254+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-21T05:39:26.142991+00:00"
+      "updatedAt": "2026-12-21T15:17:31.133101+00:00"
     }
   },
   "errors": []
