@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:18:42.368166+00:00",
+  "generatedAt": "2026-12-23T11:28:13.251631+00:00",
   "matches": [
     {
       "id": "lol-115570934355614497",
@@ -30234,9 +30234,9 @@
       "league": "NBA",
       "startsAt": "2026-12-23T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 87,
-      "awayScore": 89,
+      "status": "FINISHED",
+      "homeScore": 102,
+      "awayScore": 109,
       "homeTeam": {
         "id": "nba-28",
         "name": "猛龙",
@@ -30267,9 +30267,9 @@
       "league": "NBA",
       "startsAt": "2026-12-23T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 69,
-      "awayScore": 60,
+      "status": "FINISHED",
+      "homeScore": 127,
+      "awayScore": 117,
       "homeTeam": {
         "id": "nba-8",
         "name": "活塞",
@@ -30300,9 +30300,9 @@
       "league": "NBA",
       "startsAt": "2026-12-23T11:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 128,
+      "awayScore": 118,
       "homeTeam": {
         "id": "nba-6",
         "name": "独行侠",
@@ -47459,35 +47459,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:37.628034+00:00"
+      "updatedAt": "2026-12-23T11:28:06.981706+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:38.732575+00:00"
+      "updatedAt": "2026-12-23T11:28:07.757377+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:41.417546+00:00"
+      "updatedAt": "2026-12-23T11:28:12.721788+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:41.664592+00:00"
+      "updatedAt": "2026-12-23T11:28:12.867810+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:41.771188+00:00"
+      "updatedAt": "2026-12-23T11:28:12.975365+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:41.987760+00:00"
+      "updatedAt": "2026-12-23T11:28:13.073999+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:42.091062+00:00"
+      "updatedAt": "2026-12-23T11:28:13.162179+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-23T02:18:42.367692+00:00"
+      "updatedAt": "2026-12-23T11:28:13.251156+00:00"
     }
   },
   "errors": []
