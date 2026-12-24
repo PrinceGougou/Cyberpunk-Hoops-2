@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T08:50:59.319824+00:00",
+  "generatedAt": "2026-12-24T17:15:40.300188+00:00",
   "matches": [
     {
       "id": "lol-115570934355614497",
@@ -31059,9 +31059,9 @@
       "league": "CBA",
       "startsAt": "2026-12-24T19:35:00+08:00",
       "venue": "CBA常规赛第17轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 96,
+      "awayScore": 109,
       "homeTeam": {
         "id": "cba-40323",
         "name": "北京控股",
@@ -47756,35 +47756,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:55.758768+00:00"
+      "updatedAt": "2026-12-24T17:15:35.535016+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:56.674104+00:00"
+      "updatedAt": "2026-12-24T17:15:36.532224+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:58.808142+00:00"
+      "updatedAt": "2026-12-24T17:15:39.400232+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:58.916900+00:00"
+      "updatedAt": "2026-12-24T17:15:39.764819+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:59.003556+00:00"
+      "updatedAt": "2026-12-24T17:15:39.903167+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:59.100744+00:00"
+      "updatedAt": "2026-12-24T17:15:40.042206+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:59.208535+00:00"
+      "updatedAt": "2026-12-24T17:15:40.173556+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-24T08:50:59.319379+00:00"
+      "updatedAt": "2026-12-24T17:15:40.299768+00:00"
     }
   },
   "errors": []
