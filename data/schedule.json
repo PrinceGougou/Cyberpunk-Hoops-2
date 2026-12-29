@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:57:11.635287+00:00",
+  "generatedAt": "2026-12-29T12:31:45.901671+00:00",
   "matches": [
     {
       "id": "lol-115570934355614539",
@@ -32379,8 +32379,8 @@
       "league": "NBA",
       "startsAt": "2026-12-29T08:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 89,
+      "status": "FINISHED",
+      "homeScore": 95,
       "awayScore": 108,
       "homeTeam": {
         "id": "nba-3",
@@ -32412,9 +32412,9 @@
       "league": "NBA",
       "startsAt": "2026-12-29T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 83,
-      "awayScore": 80,
+      "status": "FINISHED",
+      "homeScore": 120,
+      "awayScore": 134,
       "homeTeam": {
         "id": "nba-5",
         "name": "骑士",
@@ -32445,9 +32445,9 @@
       "league": "NBA",
       "startsAt": "2026-12-29T10:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 38,
-      "awayScore": 43,
+      "status": "FINISHED",
+      "homeScore": 107,
+      "awayScore": 110,
       "homeTeam": {
         "id": "nba-9",
         "name": "勇士",
@@ -32478,9 +32478,9 @@
       "league": "NBA",
       "startsAt": "2026-12-29T11:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 113,
+      "awayScore": 101,
       "homeTeam": {
         "id": "nba-16",
         "name": "森林狼",
@@ -32511,9 +32511,9 @@
       "league": "CBA",
       "startsAt": "2026-12-29T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 43,
+      "awayScore": 42,
       "homeTeam": {
         "id": "cba-40314",
         "name": "深圳马可波罗",
@@ -32544,9 +32544,9 @@
       "league": "CBA",
       "startsAt": "2026-12-29T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 51,
+      "awayScore": 35,
       "homeTeam": {
         "id": "cba-40321",
         "name": "江苏肯帝亚",
@@ -48845,35 +48845,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:07.723391+00:00"
+      "updatedAt": "2026-12-29T12:31:39.787781+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:08.580052+00:00"
+      "updatedAt": "2026-12-29T12:31:40.818700+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:10.983281+00:00"
+      "updatedAt": "2026-12-29T12:31:45.241598+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:11.152087+00:00"
+      "updatedAt": "2026-12-29T12:31:45.464771+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:11.255139+00:00"
+      "updatedAt": "2026-12-29T12:31:45.575872+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:11.402976+00:00"
+      "updatedAt": "2026-12-29T12:31:45.669846+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:11.544031+00:00"
+      "updatedAt": "2026-12-29T12:31:45.802778+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-29T02:57:11.634788+00:00"
+      "updatedAt": "2026-12-29T12:31:45.901196+00:00"
     }
   },
   "errors": []
