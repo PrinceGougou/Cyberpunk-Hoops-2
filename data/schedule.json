@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:52:37.942138+00:00",
+  "generatedAt": "2026-12-30T23:45:38.989313+00:00",
   "matches": [
     {
       "id": "lol-115570934355614533",
@@ -32808,9 +32808,9 @@
       "league": "CBA",
       "startsAt": "2026-12-30T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "LIVE",
-      "homeScore": 14,
-      "awayScore": 17,
+      "status": "FINISHED",
+      "homeScore": 102,
+      "awayScore": 97,
       "homeTeam": {
         "id": "cba-40316",
         "name": "天津先行者",
@@ -32841,9 +32841,9 @@
       "league": "CBA",
       "startsAt": "2026-12-30T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "LIVE",
-      "homeScore": 12,
-      "awayScore": 13,
+      "status": "FINISHED",
+      "homeScore": 82,
+      "awayScore": 92,
       "homeTeam": {
         "id": "cba-40315",
         "name": "广州智都集团",
@@ -32874,9 +32874,9 @@
       "league": "CBA",
       "startsAt": "2026-12-30T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "LIVE",
-      "homeScore": 19,
-      "awayScore": 26,
+      "status": "FINISHED",
+      "homeScore": 104,
+      "awayScore": 103,
       "homeTeam": {
         "id": "cba-40304",
         "name": "四川锦城",
@@ -32907,9 +32907,9 @@
       "league": "CBA",
       "startsAt": "2026-12-30T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "LIVE",
-      "homeScore": 12,
-      "awayScore": 19,
+      "status": "FINISHED",
+      "homeScore": 82,
+      "awayScore": 91,
       "homeTeam": {
         "id": "cba-40320",
         "name": "青岛崂山啤酒",
@@ -32940,9 +32940,9 @@
       "league": "CBA",
       "startsAt": "2026-12-30T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "LIVE",
-      "homeScore": 8,
-      "awayScore": 11,
+      "status": "FINISHED",
+      "homeScore": 118,
+      "awayScore": 107,
       "homeTeam": {
         "id": "cba-40317",
         "name": "山西汾酒",
@@ -32973,9 +32973,9 @@
       "league": "CBA",
       "startsAt": "2026-12-30T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "LIVE",
-      "homeScore": 17,
-      "awayScore": 14,
+      "status": "FINISHED",
+      "homeScore": 90,
+      "awayScore": 82,
       "homeTeam": {
         "id": "cba-40305",
         "name": "浙江浙商证券",
@@ -39107,39 +39107,6 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100000:10022600592"
     },
     {
-      "id": "cba-100008-100110914",
-      "league": "CBA",
-      "startsAt": "2027-01-15T19:35:00+08:00",
-      "venue": "CBA常规赛第27轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-40321",
-        "name": "江苏肯帝亚",
-        "nameZh": "江苏肯帝亚",
-        "abbreviation": "江苏肯",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40319",
-        "name": "北京首钢",
-        "nameZh": "北京首钢",
-        "abbreviation": "北京首",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110914",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110914",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110914"
-    },
-    {
       "id": "cba-100008-100110910",
       "league": "CBA",
       "startsAt": "2027-01-15T19:35:00+08:00",
@@ -39173,6 +39140,39 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110910"
     },
     {
+      "id": "cba-100008-100110914",
+      "league": "CBA",
+      "startsAt": "2027-01-15T19:35:00+08:00",
+      "venue": "CBA常规赛第27轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-40321",
+        "name": "江苏肯帝亚",
+        "nameZh": "江苏肯帝亚",
+        "abbreviation": "江苏肯",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-40319",
+        "name": "北京首钢",
+        "nameZh": "北京首钢",
+        "abbreviation": "北京首",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110914",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110914",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110914"
+    },
+    {
       "id": "cba-100008-100110917",
       "league": "CBA",
       "startsAt": "2027-01-15T19:35:00+08:00",
@@ -39204,39 +39204,6 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110917",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110917"
-    },
-    {
-      "id": "cba-100008-100110920",
-      "league": "CBA",
-      "startsAt": "2027-01-15T19:35:00+08:00",
-      "venue": "CBA常规赛第27轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-61596",
-        "name": "宁波町渥",
-        "nameZh": "宁波町渥",
-        "abbreviation": "宁波町",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40312",
-        "name": "浙江稠州金租",
-        "nameZh": "浙江稠州金租",
-        "abbreviation": "浙江稠",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920"
     },
     {
       "id": "cba-100008-100110922",
@@ -39303,6 +39270,39 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110926",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110926"
+    },
+    {
+      "id": "cba-100008-100110920",
+      "league": "CBA",
+      "startsAt": "2027-01-15T19:35:00+08:00",
+      "venue": "CBA常规赛第27轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-61596",
+        "name": "宁波町渥",
+        "nameZh": "宁波町渥",
+        "abbreviation": "宁波町",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-40312",
+        "name": "浙江稠州金租",
+        "nameZh": "浙江稠州金租",
+        "abbreviation": "浙江稠",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920"
     },
     {
       "id": "nba-100000-10022600593",
@@ -39602,39 +39602,6 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110931"
     },
     {
-      "id": "cba-100008-100110939",
-      "league": "CBA",
-      "startsAt": "2027-01-16T19:35:00+08:00",
-      "venue": "CBA常规赛第27轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-40320",
-        "name": "青岛崂山啤酒",
-        "nameZh": "青岛崂山啤酒",
-        "abbreviation": "青岛崂",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40310",
-        "name": "新疆广汇能源",
-        "nameZh": "新疆广汇能源",
-        "abbreviation": "新疆广",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110939",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110939",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110939"
-    },
-    {
       "id": "cba-100008-100110934",
       "league": "CBA",
       "startsAt": "2027-01-16T19:35:00+08:00",
@@ -39699,6 +39666,39 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110936",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110936"
+    },
+    {
+      "id": "cba-100008-100110939",
+      "league": "CBA",
+      "startsAt": "2027-01-16T19:35:00+08:00",
+      "venue": "CBA常规赛第27轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-40320",
+        "name": "青岛崂山啤酒",
+        "nameZh": "青岛崂山啤酒",
+        "abbreviation": "青岛崂",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-40310",
+        "name": "新疆广汇能源",
+        "nameZh": "新疆广汇能源",
+        "abbreviation": "新疆广",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110939",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110939",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110939"
     },
     {
       "id": "nba-100000-10022600601",
@@ -49043,35 +49043,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:26.331147+00:00"
+      "updatedAt": "2026-12-30T23:45:34.499923+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:27.221136+00:00"
+      "updatedAt": "2026-12-30T23:45:35.432486+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:37.406329+00:00"
+      "updatedAt": "2026-12-30T23:45:37.819137+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:37.594574+00:00"
+      "updatedAt": "2026-12-30T23:45:38.256916+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:37.696855+00:00"
+      "updatedAt": "2026-12-30T23:45:38.542065+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:37.766495+00:00"
+      "updatedAt": "2026-12-30T23:45:38.691548+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:37.850493+00:00"
+      "updatedAt": "2026-12-30T23:45:38.844049+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-30T11:52:37.941724+00:00"
+      "updatedAt": "2026-12-30T23:45:38.988868+00:00"
     }
   },
   "errors": []
