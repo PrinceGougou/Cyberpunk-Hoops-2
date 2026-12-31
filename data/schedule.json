@@ -1,72 +1,6 @@
 {
-  "generatedAt": "2026-12-31T01:02:32.576244+00:00",
+  "generatedAt": "2026-12-31T09:24:58.361950+00:00",
   "matches": [
-    {
-      "id": "lol-115570934355614533",
-      "league": "LOL_INTL",
-      "startsAt": "2026-07-04T03:00:00Z",
-      "venue": "MSI · 淘汰赛 · BO5",
-      "status": "FINISHED",
-      "homeScore": 0,
-      "awayScore": 3,
-      "homeTeam": {
-        "id": "lol-fur",
-        "name": "FURIA",
-        "nameZh": "FURIA",
-        "abbreviation": "FUR",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "LOL_INTL",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "lol-lyon",
-        "name": "LYON",
-        "nameZh": "LYON",
-        "abbreviation": "LYON",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "LOL_INTL",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://live.bilibili.com/lol",
-      "galleryUrl": "",
-      "broadcastProvider": "LoL Esports (Riot Games)",
-      "sourceUrl": "https://lolesports.com/en-US/?leagues=msi"
-    },
-    {
-      "id": "lol-115570934355614527",
-      "league": "LOL_INTL",
-      "startsAt": "2026-07-04T08:00:00Z",
-      "venue": "MSI · 淘汰赛 · BO5",
-      "status": "FINISHED",
-      "homeScore": 2,
-      "awayScore": 3,
-      "homeTeam": {
-        "id": "lol-t1",
-        "name": "T1",
-        "nameZh": "T1",
-        "abbreviation": "T1",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "LOL_INTL",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "lol-blg",
-        "name": "BILIBILI GAMING",
-        "nameZh": "BILIBILI GAMING",
-        "abbreviation": "BLG",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "LOL_INTL",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://live.bilibili.com/lol",
-      "galleryUrl": "",
-      "broadcastProvider": "LoL Esports (Riot Games)",
-      "sourceUrl": "https://lolesports.com/en-US/?leagues=msi"
-    },
     {
       "id": "lol-115570934355614569",
       "league": "LOL_INTL",
@@ -33006,9 +32940,9 @@
       "league": "NBA",
       "startsAt": "2026-12-31T08:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 46,
-      "awayScore": 43,
+      "status": "FINISHED",
+      "homeScore": 97,
+      "awayScore": 115,
       "homeTeam": {
         "id": "nba-3",
         "name": "鹈鹕",
@@ -33039,9 +32973,9 @@
       "league": "NBA",
       "startsAt": "2026-12-31T08:30:00+08:00",
       "venue": "NBA常规赛",
-      "status": "LIVE",
-      "homeScore": 22,
-      "awayScore": 20,
+      "status": "FINISHED",
+      "homeScore": 100,
+      "awayScore": 113,
       "homeTeam": {
         "id": "nba-27",
         "name": "奇才",
@@ -33072,9 +33006,9 @@
       "league": "NBA",
       "startsAt": "2026-12-31T09:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 115,
+      "awayScore": 100,
       "homeTeam": {
         "id": "nba-2",
         "name": "凯尔特人",
@@ -33105,9 +33039,9 @@
       "league": "NBA",
       "startsAt": "2026-12-31T10:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 117,
+      "awayScore": 123,
       "homeTeam": {
         "id": "nba-20",
         "name": "76人",
@@ -33138,9 +33072,9 @@
       "league": "NBA",
       "startsAt": "2026-12-31T10:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 115,
+      "awayScore": 111,
       "homeTeam": {
         "id": "nba-18",
         "name": "尼克斯",
@@ -33171,9 +33105,9 @@
       "league": "NBA",
       "startsAt": "2026-12-31T11:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 105,
+      "awayScore": 106,
       "homeTeam": {
         "id": "nba-10",
         "name": "火箭",
@@ -49274,35 +49208,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:27.667120+00:00"
+      "updatedAt": "2026-12-31T09:24:53.245756+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:28.694886+00:00"
+      "updatedAt": "2026-12-31T09:24:54.148993+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:31.388668+00:00"
+      "updatedAt": "2026-12-31T09:24:57.961119+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:31.750446+00:00"
+      "updatedAt": "2026-12-31T09:24:58.047002+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:31.868845+00:00"
+      "updatedAt": "2026-12-31T09:24:58.127331+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:32.129254+00:00"
+      "updatedAt": "2026-12-31T09:24:58.191790+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:32.354516+00:00"
+      "updatedAt": "2026-12-31T09:24:58.270281+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-31T01:02:32.575786+00:00"
+      "updatedAt": "2026-12-31T09:24:58.361499+00:00"
     }
   },
   "errors": []
