@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T09:24:58.361950+00:00",
+  "generatedAt": "2026-12-31T17:54:07.682728+00:00",
   "matches": [
     {
       "id": "lol-115570934355614569",
@@ -33138,9 +33138,9 @@
       "league": "CBA",
       "startsAt": "2026-12-31T19:35:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 90,
+      "awayScore": 66,
       "homeTeam": {
         "id": "cba-40312",
         "name": "浙江稠州金租",
@@ -33171,9 +33171,9 @@
       "league": "CBA",
       "startsAt": "2026-12-31T20:00:00+08:00",
       "venue": "CBA常规赛第20轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 98,
+      "awayScore": 69,
       "homeTeam": {
         "id": "cba-40313",
         "name": "广东东阳光",
@@ -39140,6 +39140,39 @@
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110917"
     },
     {
+      "id": "cba-100008-100110920",
+      "league": "CBA",
+      "startsAt": "2027-01-15T19:35:00+08:00",
+      "venue": "CBA常规赛第27轮",
+      "status": "UPCOMING",
+      "homeScore": null,
+      "awayScore": null,
+      "homeTeam": {
+        "id": "cba-61596",
+        "name": "宁波町渥",
+        "nameZh": "宁波町渥",
+        "abbreviation": "宁波町",
+        "primaryColor": "#00f0ff",
+        "secondaryColor": "#bc00dd",
+        "group": "CBA",
+        "roster": []
+      },
+      "awayTeam": {
+        "id": "cba-40312",
+        "name": "浙江稠州金租",
+        "nameZh": "浙江稠州金租",
+        "abbreviation": "浙江稠",
+        "primaryColor": "#ff0055",
+        "secondaryColor": "#f8ff00",
+        "group": "CBA",
+        "roster": []
+      },
+      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
+      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
+      "broadcastProvider": "Tencent Sports",
+      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920"
+    },
+    {
       "id": "cba-100008-100110922",
       "league": "CBA",
       "startsAt": "2027-01-15T19:35:00+08:00",
@@ -39204,39 +39237,6 @@
       "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110926",
       "broadcastProvider": "Tencent Sports",
       "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110926"
-    },
-    {
-      "id": "cba-100008-100110920",
-      "league": "CBA",
-      "startsAt": "2027-01-15T19:35:00+08:00",
-      "venue": "CBA常规赛第27轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
-      "homeTeam": {
-        "id": "cba-61596",
-        "name": "宁波町渥",
-        "nameZh": "宁波町渥",
-        "abbreviation": "宁波町",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "CBA",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "cba-40312",
-        "name": "浙江稠州金租",
-        "nameZh": "浙江稠州金租",
-        "abbreviation": "浙江稠",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "CBA",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
-      "galleryUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920",
-      "broadcastProvider": "Tencent Sports",
-      "sourceUrl": "https://sports.qq.com/kbsweb/game.htm?mid=100008:100110920"
     },
     {
       "id": "nba-100000-10022600593",
@@ -49208,35 +49208,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:53.245756+00:00"
+      "updatedAt": "2026-12-31T17:54:01.964121+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:54.148993+00:00"
+      "updatedAt": "2026-12-31T17:54:02.935523+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:57.961119+00:00"
+      "updatedAt": "2026-12-31T17:54:06.510832+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:58.047002+00:00"
+      "updatedAt": "2026-12-31T17:54:06.822905+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:58.127331+00:00"
+      "updatedAt": "2026-12-31T17:54:07.043131+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:58.191790+00:00"
+      "updatedAt": "2026-12-31T17:54:07.289792+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:58.270281+00:00"
+      "updatedAt": "2026-12-31T17:54:07.460034+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2026-12-31T09:24:58.361499+00:00"
+      "updatedAt": "2026-12-31T17:54:07.682141+00:00"
     }
   },
   "errors": []
