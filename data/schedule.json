@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T16:40:53.641108+00:00",
+  "generatedAt": "2027-01-01T23:36:12.036324+00:00",
   "matches": [
     {
       "id": "lol-115570934355614551",
@@ -33501,9 +33501,9 @@
       "league": "NBA",
       "startsAt": "2027-01-02T06:00:00+08:00",
       "venue": "NBA常规赛",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 83,
+      "awayScore": 62,
       "homeTeam": {
         "id": "nba-24",
         "name": "马刺",
@@ -49241,35 +49241,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:49.162360+00:00"
+      "updatedAt": "2027-01-01T23:36:07.671535+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:50.003513+00:00"
+      "updatedAt": "2027-01-01T23:36:08.588204+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:53.123430+00:00"
+      "updatedAt": "2027-01-01T23:36:10.768611+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:53.334020+00:00"
+      "updatedAt": "2027-01-01T23:36:11.122045+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:53.410624+00:00"
+      "updatedAt": "2027-01-01T23:36:11.351689+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:53.482125+00:00"
+      "updatedAt": "2027-01-01T23:36:11.571040+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:53.573011+00:00"
+      "updatedAt": "2027-01-01T23:36:11.815538+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2027-01-01T16:40:53.640641+00:00"
+      "updatedAt": "2027-01-01T23:36:12.035869+00:00"
     }
   },
   "errors": []
