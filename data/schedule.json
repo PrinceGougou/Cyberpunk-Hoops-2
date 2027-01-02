@@ -1,39 +1,6 @@
 {
-  "generatedAt": "2027-01-02T06:10:36.907084+00:00",
+  "generatedAt": "2027-01-02T13:42:54.140033+00:00",
   "matches": [
-    {
-      "id": "lol-115570934355614563",
-      "league": "LOL_INTL",
-      "startsAt": "2026-07-06T08:00:00Z",
-      "venue": "MSI · 淘汰赛 · BO5",
-      "status": "FINISHED",
-      "homeScore": 3,
-      "awayScore": 0,
-      "homeTeam": {
-        "id": "lol-t1",
-        "name": "T1",
-        "nameZh": "T1",
-        "abbreviation": "T1",
-        "primaryColor": "#00f0ff",
-        "secondaryColor": "#bc00dd",
-        "group": "LOL_INTL",
-        "roster": []
-      },
-      "awayTeam": {
-        "id": "lol-fur",
-        "name": "FURIA",
-        "nameZh": "FURIA",
-        "abbreviation": "FUR",
-        "primaryColor": "#ff0055",
-        "secondaryColor": "#f8ff00",
-        "group": "LOL_INTL",
-        "roster": []
-      },
-      "videoHighlightUrl": "https://live.bilibili.com/lol",
-      "galleryUrl": "",
-      "broadcastProvider": "LoL Esports (Riot Games)",
-      "sourceUrl": "https://lolesports.com/en-US/?leagues=msi"
-    },
     {
       "id": "lol-115570934355614587",
       "league": "LOL_INTL",
@@ -33534,9 +33501,9 @@
       "league": "CBA",
       "startsAt": "2027-01-02T19:35:00+08:00",
       "venue": "CBA常规赛第21轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "LIVE",
+      "homeScore": 101,
+      "awayScore": 102,
       "homeTeam": {
         "id": "cba-40307",
         "name": "福建晋江文旅",
@@ -33567,9 +33534,9 @@
       "league": "CBA",
       "startsAt": "2027-01-02T19:35:00+08:00",
       "venue": "CBA常规赛第21轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 79,
+      "awayScore": 73,
       "homeTeam": {
         "id": "cba-40313",
         "name": "广东东阳光",
@@ -33600,9 +33567,9 @@
       "league": "CBA",
       "startsAt": "2027-01-02T19:35:00+08:00",
       "venue": "CBA常规赛第21轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 93,
+      "awayScore": 85,
       "homeTeam": {
         "id": "cba-40311",
         "name": "长白山恩都里",
@@ -33633,9 +33600,9 @@
       "league": "CBA",
       "startsAt": "2027-01-02T19:35:00+08:00",
       "venue": "CBA常规赛第21轮",
-      "status": "UPCOMING",
-      "homeScore": null,
-      "awayScore": null,
+      "status": "FINISHED",
+      "homeScore": 98,
+      "awayScore": 72,
       "homeTeam": {
         "id": "cba-40312",
         "name": "浙江稠州金租",
@@ -49340,35 +49307,35 @@
   "acquisition": {
     "NBA": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:32.304209+00:00"
+      "updatedAt": "2027-01-02T13:42:49.916707+00:00"
     },
     "CBA": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:33.224335+00:00"
+      "updatedAt": "2027-01-02T13:42:50.838612+00:00"
     },
     "CHINA_MEN_OFFICIAL": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:35.726175+00:00"
+      "updatedAt": "2027-01-02T13:42:53.657418+00:00"
     },
     "LOL_LPL": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:35.971037+00:00"
+      "updatedAt": "2027-01-02T13:42:53.793155+00:00"
     },
     "LOL_LCK": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:36.208126+00:00"
+      "updatedAt": "2027-01-02T13:42:53.898372+00:00"
     },
     "LOL_WORLDS": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:36.346721+00:00"
+      "updatedAt": "2027-01-02T13:42:53.989140+00:00"
     },
     "LOL_MSI": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:36.632159+00:00"
+      "updatedAt": "2027-01-02T13:42:54.076669+00:00"
     },
     "LOL_FIRST_STAND": {
       "mode": "live",
-      "updatedAt": "2027-01-02T06:10:36.906761+00:00"
+      "updatedAt": "2027-01-02T13:42:54.139685+00:00"
     }
   },
   "errors": []
